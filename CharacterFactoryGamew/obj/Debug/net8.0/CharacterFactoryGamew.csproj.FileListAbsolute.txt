@@ -1,0 +1,14 @@
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/bin/Debug/net8.0/CharacterFactoryGamew
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/bin/Debug/net8.0/CharacterFactoryGamew.deps.json
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/bin/Debug/net8.0/CharacterFactoryGamew.runtimeconfig.json
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/bin/Debug/net8.0/CharacterFactoryGamew.dll
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/bin/Debug/net8.0/CharacterFactoryGamew.pdb
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/obj/Debug/net8.0/CharacterFactoryGamew.GeneratedMSBuildEditorConfig.editorconfig
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/obj/Debug/net8.0/CharacterFactoryGamew.AssemblyInfoInputs.cache
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/obj/Debug/net8.0/CharacterFactoryGamew.AssemblyInfo.cs
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/obj/Debug/net8.0/CharacterFactoryGamew.csproj.CoreCompileInputs.cache
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/obj/Debug/net8.0/CharacterFactoryGamew.dll
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/obj/Debug/net8.0/refint/CharacterFactoryGamew.dll
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/obj/Debug/net8.0/CharacterFactoryGamew.pdb
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/obj/Debug/net8.0/CharacterFactoryGamew.genruntimeconfig.cache
+/Users/heshani/Documents/01. XMAK DEGREE /04. 3RD YEAR /01. DESIGN PATTERNS /Exercise3/CharacterFactoryGamew/obj/Debug/net8.0/ref/CharacterFactoryGamew.dll
